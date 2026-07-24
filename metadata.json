@@ -1,0 +1,6 @@
+{
+  "name": "Smart School Access Control System",
+  "description": "Smart School Access Control System using QR Codes for Android Tablet UI simulation and management dashboard.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

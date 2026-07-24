@@ -1,0 +1,36 @@
+{
+  "entities": {
+    "students": {
+      "title": "Students",
+      "description": "Estudiantes registrados en el sistema Kiosk",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "code": { "type": "string" },
+        "career": { "type": "string" },
+        "avatarUrl": { "type": "string" },
+        "status": { "type": "string" }
+      },
+      "required": ["id", "name", "code", "career"]
+    },
+    "attendance_records": {
+      "title": "Attendance Records",
+      "description": "Registros de asistencia escaneados en la Tablet Kiosk",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "studentId": { "type": "string" },
+        "studentName": { "type": "string" },
+        "studentCode": { "type": "string" },
+        "studentCareer": { "type": "string" },
+        "avatarUrl": { "type": "string" },
+        "timestamp": { "type": "string" },
+        "type": { "type": "string" },
+        "syncStatus": { "type": "string" },
+        "kioskDeviceUid": { "type": "string" }
+      },
+      "required": ["id", "studentId", "studentName", "studentCode", "timestamp", "type"]
+    }
+  }
+}
